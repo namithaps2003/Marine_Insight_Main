@@ -62,6 +62,7 @@ import LoginnPage from './pages/LoginnPage';
 import SignnupPage from './pages/Signnup';
 import SingleDetection from './pages/SingleDetection';
 import SummaryStatsProvider from './context/SummaryStatsProvider';
+import QAPage from './pages/QAPage';
 
 function App() {
   return (
@@ -81,6 +82,7 @@ function App() {
           <Route path="/loginn" element={<LoginnPage />} />
           <Route path="/signnup" element={<SignnupPage />} />
           <Route path="/detections/:id" element={<SingleDetection />} />
+            <Route path="/qa" element={<QAPage />} />
         </Routes>
       </SummaryStatsProvider>
     </BrowserRouter>

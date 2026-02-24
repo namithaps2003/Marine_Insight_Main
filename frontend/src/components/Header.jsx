@@ -12,7 +12,7 @@ const Header = ({ type = 'main' }) => {
                     {type === 'main' && (
                          <ul>
                             <li><Link to="/dashboard">Dashboard</Link></li>
-                            <li><Link to="/upload">Analysis</Link></li>
+                            <li><Link to="/qa">Analysis</Link></li>
                             <li><Link to="/report">Reports</Link></li>
                             <li><Link to="/loginn">Logout</Link></li>
                         </ul>

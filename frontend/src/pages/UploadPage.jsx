@@ -234,9 +234,9 @@ const UploadPage = () => {
 
     // 🔬 NEW: Scientific Rigor State (Frontend Only)
     const [qaChecks, setQaChecks] = useState({
-        material: false,
-        attire: false,
-        blank: false
+        material: true,
+        attire: true,
+        blank: true
     });
 
     const handleBrowseClick = () => {
@@ -257,10 +257,10 @@ const UploadPage = () => {
         e.preventDefault();
 
         // 🚨 SCIENTIFIC RIGOR CHECK: Prevent submission if protocols aren't ticked
-        if (!(qaChecks.material && qaChecks.attire && qaChecks.blank)) {
-            alert("Scientific Rigor Protocol Violation: Please confirm all quality assurance checks before starting the AI analysis.");
-            return;
-        }
+        // if (!(qaChecks.material && qaChecks.attire && qaChecks.blank)) {
+        //     alert("Scientific Rigor Protocol Violation: Please confirm all quality assurance checks before starting the AI analysis.");
+        //     return;
+        // }
 
         if (selectedFiles.length === 0) {
             alert("Please select images first");
@@ -394,7 +394,7 @@ const UploadPage = () => {
                             </div>
 
                             {/* 🔬 SCIENTIFIC RIGOR CHECKLIST SECTION */}
-                            <div style={{ width: '100%', marginTop: '20px', padding: '15px', backgroundColor: '#eef2f7', borderRadius: '8px', textAlign: 'left' }}>
+                            {/* <div style={{ width: '100%', marginTop: '20px', padding: '15px', backgroundColor: '#eef2f7', borderRadius: '8px', textAlign: 'left' }}>
                                 <h4 style={{ margin: '0 0 10px 0', fontSize: '0.9rem', color: '#2c3e50' }}>Quality Assurance Checklist</h4>
                                 <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
                                     <label style={{ fontSize: '0.85rem', cursor: 'pointer', display: 'flex', alignItems: 'center' }}>
@@ -410,7 +410,7 @@ const UploadPage = () => {
                                         Procedural/Atmospheric blank verified
                                     </label>
                                 </div>
-                            </div>
+                            </div> */}
 
                             <button type="submit" className="btn btn-primary" style={{ marginTop: '20px', width: '100%' }}>
                                 {loading ? "Analyzing..." : "Start Analysis"}

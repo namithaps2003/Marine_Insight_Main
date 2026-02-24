@@ -152,7 +152,7 @@ const DashboardPage = () => {
             <div ref={container}>
                 <div className="dashboard-header">
                     <h1>Dashboard</h1>
-                    <Link to="/upload" className="btn">Start New Analysis</Link>
+                    <Link to="/qa" className="btn">Start New Analysis</Link>
                 </div>
 
                 <h2 className="section-title">Recent Analyses</h2>
