@@ -4,7 +4,7 @@
 # from langchain_huggingface import HuggingFaceEmbeddings
 
 # # 1. Setup Gemini (Global Initialization)
-# API_KEY = "AIzaSyD3z8EEqYI-CPzzHDTrgbZWrXoddqSM2m4" 
+# API_KEY = "your key" 
 
 # # Initialize the new Client
 # client = genai.Client(api_key=API_KEY)
